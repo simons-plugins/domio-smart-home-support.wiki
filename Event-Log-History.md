@@ -29,5 +29,5 @@ The event log tab shows real-time log entries as they happen. With event log his
 
 ## Requirements
 
-- The [Logs Over Reflector](https://www.indigodomo.com/pluginstore/) plugin must be installed for historical log access
+- The [Logs Over Reflector](https://www.indigodomo.com/pluginstore/317/) plugin must be installed for historical log access
 - Real-time log streaming works without the plugin
