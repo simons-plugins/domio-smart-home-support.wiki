@@ -20,8 +20,7 @@ Welcome to the Domio wiki — your guide to the iOS app for [Indigo](https://www
 
 ## Siri, Shortcuts & Apple Watch
 
-- [Ask Indigo via Siri](Ask-Indigo-via-Siri) — AI voice assistant through Siri
-- [Set Variable via Shortcuts](Set-Variable-via-Shortcuts) — Location-based automations
+- [Siri & Shortcuts](Siri-and-Shortcuts) — All available actions, automations, location triggers, and examples
 - [Apple Watch Voice Control](Apple-Watch-Voice-Control) — Voice commands from your wrist
 - [Configurable AI Models](Configurable-AI-Models) — Choose your preferred AI model
 
