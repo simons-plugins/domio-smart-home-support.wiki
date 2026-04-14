@@ -10,7 +10,7 @@ View and edit Indigo variables. Variables store values like temperatures, states
 - **Copy to clipboard** — tap a variable to copy its value
 - **Real-time sync** — values update automatically when changed on the server
 - **Search** — filter variables by name
-- **Set via Shortcuts** — update variables from iOS Shortcuts automations (see [Set Variable via Shortcuts](Set-Variable-via-Shortcuts))
+- **Set via Shortcuts** — update variables from iOS Shortcuts automations (see [Siri and Shortcuts](Siri-and-Shortcuts))
 
 ## How to Use
 
